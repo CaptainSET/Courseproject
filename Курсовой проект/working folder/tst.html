@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Прототип типовой страницы - Афиша выставок</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #e0e0e0;
+            padding: 20px;
+        }
+        .prototype-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            outline: 2px solid #333;
+        }
+        .block {
+            border: 1px dashed #999;
+            background: #f5f5f5;
+            text-align: center;
+            padding: 15px;
+            margin: 10px;
+            font-size: 14px;
+            color: #555;
+        }
+        .flex-row {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+        .note {
+            background: #fff3cd;
+            font-size: 11px;
+            color: #856404;
+            margin-top: 5px;
+            padding: 3px;
+        }
+        .filter-group {
+            display: inline-block;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="prototype-container">
+
+        <!-- ВЕРХНЯЯ ПАНЕЛЬ -->
+        <div class="block">Верхняя панель (top-bar)<br>Адрес музея | Версия для слабовидящих | Переключатель языка</div>
+
+        <!-- ХЕДЕР -->
+        <div class="flex-row">
+            <div class="block" style="flex: 2; margin-right: 5px;">Логотип и название сайта</div>
+            <div class="block" style="flex: 1; margin-left: 5px;">Поиск по сайту</div>
+            <div class="block" style="flex: 1; margin-left: 5px;">Кнопка "Забронировать билеты"</div>
+        </div>
+
+        <!-- НАВИГАЦИОННОЕ МЕНЮ -->
+        <div class="block">Навигационное меню (nav-menu)<br>Активный пункт "Экспозиции" выделен</div>
+
+        <!-- ХЛЕБНЫЕ КРОШКИ -->
+        <div class="block">Хлебные крошки (breadcrumbs)<br>Главная › Экспозиции и выставки</div>
+
+        <!-- ЗАГОЛОВОК СТРАНИЦЫ H1 -->
+        <div class="block">Заголовок H1: «Все выставки и экспозиции»</div>
+
+        <!-- ПАНЕЛЬ ФИЛЬТРАЦИИ -->
+        <div class="block">
+            ПАНЕЛЬ ФИЛЬТРАЦИИ (filter-bar)<br>
+            Группа 1: Сортировка (По умолчанию / Название А-Я / Название Я-А)<br>
+            Группа 2: Показывать (6 / 9 / 12 / Все выставки)<br>
+            Поле поиска по названию/описанию
+        </div>
+
+        <!-- СЕТКА КАРТОЧЕК ВЫСТАВОК -->
+        <div class="grid-3">
+            <div class="block">Карточка выставки 1</div>
+            <div class="block">Карточка выставки 2</div>
+            <div class="block">Карточка выставки 3</div>
+            <div class="block">Карточка выставки 4</div>
+            <div class="block">Карточка выставки 5</div>
+            <div class="block">Карточка выставки 6</div>
+        </div>
+
+        <!-- ПАГИНАЦИЯ -->
+        <div class="block">ПАГИНАЦИЯ (pagination)<br>« Предыдущая | 1 | 2 | 3 | Следующая »</div>
+
+        <!-- ФУТЕР -->
+        <div class="flex-row">
+            <div class="block" style="flex: 1;">Колонка футера: название музея, копирайт, карта сайта</div>
+            <div class="block" style="flex: 1;">Колонка футера: подписка на новости (поле email + кнопка)</div>
+            <div class="block" style="flex: 1;">Колонка футера: иконки социальных сетей</div>
+        </div>
+
+        <!-- ПАРТНЕРЫ -->
+        <div class="flex-row">
+            <div class="block" style="flex: 1;">Логотип партнера 1</div>
+            <div class="block" style="flex: 1;">Логотип партнера 2</div>
+            <div class="block" style="flex: 1;">Логотип партнера 3</div>
+            <div class="block" style="flex: 1;">Логотип партнера 4</div>
+        </div>
+
+    </div>
+</body>
+</html>
